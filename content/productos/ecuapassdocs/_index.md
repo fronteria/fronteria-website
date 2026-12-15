@@ -9,14 +9,14 @@ Permite manejar y crear de forma simple y semi-automática los tres tipos de doc
 <div class="video-container">
     <div class="video-wrapper">
         <h3>Carta de Porte</h3>
-        <video controls>
+        <video controls poster="/recursos/videos/EcuapassDocs-portada.png">
             <source src="/recursos/videos/video-EcuapassDocs-Creacion-Inteligente-Cartadeporte-ECUAPASS.mp4" type="video/mp4">
             Your browser does not support the video tag.
         </video>
     </div>
     <div class="video-wrapper">
         <h3>Manifiesto</h3>
-        <video controls>
+        <video controls poster="/recursos/videos/EcuapassDocs-portada.png">
             <source src="/recursos/videos/video-EcuapassDocs-Creacion-Inteligente-Manifiesto-ECUAPASS.mp4" type="video/mp4">
             Your browser does not support the video tag.
         </video>

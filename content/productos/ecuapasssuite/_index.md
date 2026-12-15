@@ -32,14 +32,14 @@ Puede observar estos videos para una mejor apreciación de las aplicaciones:
 		<div class="video-container-horizontal">
 			<div class="video-wrapper-horizontal">
 				<h3>Carta de Porte</h3>
-					<video controls>
+					<video controls poster="/recursos/videos/EcuapassDocs-portada.png">
                         <source src="/recursos/videos/video-EcuapassDocs-Creacion-Inteligente-Cartadeporte-ECUAPASS.mp4" type="video/mp4">
 						Your browser does not support the video tag.
 					</video>
 			</div>
 			<div class="video-wrapper-horizontal">
 				<h3>Manifiesto</h3>
-					<video controls>
+					<video controls poster="/recursos/videos/EcuapassDocs-portada.png">
                         <source src="/recursos/videos/video-EcuapassDocs-Creacion-Inteligente-Manifiesto-ECUAPASS.mp4" type="video/mp4">
 						Your browser does not support the video tag.
 				</video>

@@ -2,6 +2,8 @@
 FronterIA Website created using 'hugo' tool
 
 ## LOG
+2026/Dic/15: v2.0.1 : Updated EcuDocs cpi video
+
 23/Nov/2026: Added consultoria, hidden courses
 
 06/Nov/07: Added gemini session.
